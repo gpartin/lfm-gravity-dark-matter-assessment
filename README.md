@@ -192,3 +192,5 @@ with no exploratory or diagnostic tests included.**
 
 Last audit: Session 33
 Auditor: AI Coding Agent
+
+[Support independent mathematical research](https://emergentphysicslab.com/sponsor)
